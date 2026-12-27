@@ -112,6 +112,8 @@ if nav == "Dashboard":
     if b4.button("Manage Renewal", use_container_width=True):
         st.session_state.screen = "Renewal"
         st.rerun()
+    if st.button("Reset Demo"):
+        reset_demo()
 
     if st.session_state.get("editing", False):
         with st.expander("Edit subscription", expanded=True):
