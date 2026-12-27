@@ -1,0 +1,37 @@
+SharedPlan - 2 to 3 Minute Assignment Walkthrough
+
+Introduction:
+Hello, my name is [name], and our team ENTRAVERSE presents SharedPlan, a minimal SaaS subscription management prototype.
+
+Problem statement:
+Two friends share Canva Pro for 500 rupees per month. Their usage may be unequal, repayment can be delayed, and renewal dates are easy to forget.
+
+Proposed solution:
+SharedPlan is a simple simulated application that helps users divide costs fairly, track repayments, and discuss renewal decisions.
+
+Dashboard demonstration:
+Start on Dashboard. Point out Welcome, Ananya, the Canva Pro details, summary cards, and navigation buttons. Click Manage Subscription and edit the name, amount, or renewal date if needed.
+
+Usage-based payment calculation:
+Click Split Payment. Show the Ananya usage as 2 days and Riya usage as 6 days. Explain that the usage-based split gives Ananya 125 rupees and Riya 375 rupees. Select Usage-Based and click Confirm Split. Also demonstrate that zero usage produces a warning and equal splitting.
+
+Payment tracking:
+Click View Payments. Explain that Ananya has paid the full amount and Riya owes her contribution. Click Send Reminder, then Mark Payment as Received and View Payment History.
+
+Renewal management:
+Click Manage Renewal. Explain Continue Subscription and Request Cancellation. Click Request Cancellation and Switch to Riya's view. In Riya's view, demonstrate Reject Cancellation or Approve Cancellation.
+
+Unexpected situations and error handling:
+Explain that zero usage cannot divide incorrectly, negative values are prevented, and cancellation cannot proceed without partner approval or provider verification. A later response keeps the request pending.
+
+Main assumption:
+The prototype uses realistic mock data and simulated actions. It does not process real payments or cancel real subscriptions.
+
+Included features:
+Include five connected screens, automatic split calculations, payment tracking, renewal requests, partner approval, confirmation, and reset demo.
+
+Excluded features:
+This prototype excludes accounts, APIs, databases, real payments, real cancellation, and external integrations.
+
+Conclusion:
+SharedPlan makes shared subscription costs and renewal decisions clearer and easier to manage. Thank you.
